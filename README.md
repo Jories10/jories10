@@ -58,7 +58,7 @@ I'm open to connecting with developers, collaborating on projects, sharing knowl
 
 ### 📫 Contact
 
-* Facebook: https://www.facebook.com/selfImprovement.me
+* https://www.facebook.com/selfImprovement.me
 * 09511316138
 * joriescondat0@gmail.com
 
