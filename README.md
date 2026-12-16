@@ -1,65 +1,50 @@
 # 👋 Hi, I'm Mr.Discipline
 
-I'm a **Front-End Web Developer** focused on building responsive, modern, and user-friendly web applications.
+### Front-End Developer | React.js & TypeScript
 
-I enjoy turning ideas into functional interfaces and continuously improving my skills through **real-world projects, problem-solving, and hands-on development**. My current focus is strengthening my expertise in **React.js, TypeScript, and modern frontend development**, while gradually expanding into backend development with **Node.js** to become a well-rounded Full-Stack Web Developer.
+I build responsive web interfaces with **React, TypeScript, JavaScript, and Tailwind CSS**. My focus is turning application requirements and design ideas into functional, organized, and maintainable user interfaces.
 
-## 🚀 Currently Working On
+I work with React's component-based architecture to create reusable UI elements, manage application state, and structure navigation across different views. I also pay attention to responsive layouts, code organization, and user experience—not just making an interface look good, but making it work properly.
 
-* Building real-world projects with **React.js**
-* Strengthening my **JavaScript and TypeScript** fundamentals
-* Developing reusable, maintainable **component-based interfaces**
-* Improving **responsive and accessible web development**
-* Learning frontend architecture and **separation of concerns**
-* Exploring **Node.js, Express.js, SQL, and REST APIs**
-* Continuously improving my problem-solving and development workflow
+I'm currently focused on sharpening my frontend development skills through hands-on projects, improving my understanding of application architecture, and writing cleaner, more maintainable code. My longer-term goal is to expand into full-stack development with Node.js.
 
-## 🛠️ Technologies
+**Explore my work:** [Portfolio Website](https://portfolio-plum-gamma-54hmk7zhh4.vercel.app/)
 
-### Frontend
+---
 
-* HTML5
-* CSS3
-* JavaScript
-* TypeScript
-* React.js
-* Tailwind CSS
+## 🧩 What I Can Build
 
-### Currently Exploring
+- **Responsive Web Interfaces** – Layouts that adapt to different screen sizes and devices.
+- **Reusable React Components** – Modular UI components that make applications easier to maintain and extend.
+- **State-Driven Applications** – Managing shared and component-level state using React Context API and React fundamentals.
+- **Multi-Page Interfaces** – Organizing application views and navigation with React Router.
+- **Styled User Interfaces** – Building consistent layouts and interfaces using Tailwind CSS.
+- **Typed Frontend Code** – Using TypeScript to improve code clarity and catch potential errors.
+- **Frontend Testing** – Familiarity with writing tests using Jest.
 
-* Node.js
-* Express.js
-* SQL
-* REST APIs
-* Backend development
+## 🛠️ Tech Stack
 
-### Tools
+### Frontend Development
 
-* Git
-* GitHub
-* VS Code
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-## 📂 What I Build
+### Libraries & State Management
 
-I focus on building practical web projects that help me strengthen my understanding of:
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
+![Context API](https://img.shields.io/badge/Context_API-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Lucide React](https://img.shields.io/badge/Lucide_React-F56565?style=for-the-badge&logo=lucide&logoColor=white)
 
-* Responsive UI development
-* Component-based architecture
-* Reusable components
-* State and data flow
-* API integration
-* Form handling
-* Clean and maintainable code
-* Frontend architecture
+### Testing
 
-## 🤝 Let's Connect
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 
-I'm open to connecting with developers, collaborating on projects, sharing knowledge, and exploring opportunities in **front-end development**.
+### Development Tools
 
-### 📫 Contact
-
-* https://www.facebook.com/selfImprovement.me
-* 09511316138
-* joriescondat0@gmail.com
-
-> **Build. Break. Learn. Improve.**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
