@@ -48,3 +48,15 @@ I'm currently focused on sharpening my frontend development skills through hands
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+🤝 Let's Connect
+
+I'm interested in Junior Front-End Developer opportunities, collaborating with other developers, and contributing to meaningful web projects.
+
+Portfolio: View My Portfolio
+
+Email: joriescondat0@gmail.com
+
+Facebook: Connect with me
+
+Build with purpose. Write with clarity. Improve through practice.
