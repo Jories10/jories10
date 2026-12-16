@@ -53,10 +53,6 @@ I'm currently focused on sharpening my frontend development skills through hands
 
 I'm interested in Junior Front-End Developer opportunities, collaborating with other developers, and contributing to meaningful web projects.
 
-Portfolio: View My Portfolio
-
 Email: joriescondat0@gmail.com
-
-Facebook: Connect with me
 
 Build with purpose. Write with clarity. Improve through practice.
